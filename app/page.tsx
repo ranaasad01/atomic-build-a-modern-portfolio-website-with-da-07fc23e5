@@ -10,7 +10,25 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 import { motion, useReducedMotion } from "framer-motion";
+
+
+
+
+
+
 
 
 
@@ -22,7 +40,19 @@ import Link from "next/link";
 
 
 
+
+
+
+
+
+
 import { ArrowRight, Code2 as Github, Sparkles, Star, Check, Mail, MessageCircle as Twitter, Briefcase as Linkedin, ExternalLink, Code, Layout, Terminal, Activity } from 'lucide-react';
+
+
+
+
+
+
 
 
 
@@ -34,7 +64,19 @@ import { useTranslations } from "next-intl";
 
 
 
+
+
+
+
+
+
 import { BRAND } from "@/lib/data";
+
+
+
+
+
+
 
 
 
@@ -46,7 +88,19 @@ import {
 
 
 
+
+
+
+
+
+
   fadeInUp,
+
+
+
+
+
+
 
 
 
@@ -58,7 +112,19 @@ import {
 
 
 
+
+
+
+
+
+
   staggerContainer,
+
+
+
+
+
+
 
 
 
@@ -70,7 +136,19 @@ import {
 
 
 
+
+
+
+
+
+
   slideInLeft,
+
+
+
+
+
+
 
 
 
@@ -82,7 +160,25 @@ import {
 
 
 
+
+
+
+
+
+
 } from "@/lib/motion";
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -106,13 +202,37 @@ import {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 const featuredProjects = [
 
 
 
 
 
+
+
+
+
+
+
   {
+
+
+
+
+
+
 
 
 
@@ -124,13 +244,31 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     title: "Orbit Design System",
 
 
 
 
 
+
+
+
+
+
+
     description:
+
+
+
+
+
+
 
 
 
@@ -142,7 +280,19 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     tags: ["React", "TypeScript", "Storybook", "Figma"],
+
+
+
+
+
+
 
 
 
@@ -154,13 +304,31 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     href: "/projects",
 
 
 
 
 
+
+
+
+
+
+
     featured: true,
+
+
+
+
+
+
 
 
 
@@ -172,13 +340,31 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
   },
 
 
 
 
 
+
+
+
+
+
+
   {
+
+
+
+
+
+
 
 
 
@@ -190,13 +376,31 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     title: "Pulse Analytics",
 
 
 
 
 
+
+
+
+
+
+
     description:
+
+
+
+
+
+
 
 
 
@@ -208,7 +412,19 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     tags: ["Next.js", "Recharts", "Supabase", "Tailwind"],
+
+
+
+
+
+
 
 
 
@@ -220,7 +436,19 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     href: "/projects",
+
+
+
+
+
+
 
 
 
@@ -232,13 +460,31 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     stat: "10k+ events/s",
 
 
 
 
 
+
+
+
+
+
+
   },
+
+
+
+
+
+
 
 
 
@@ -250,7 +496,19 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     id: "3",
+
+
+
+
+
+
 
 
 
@@ -262,7 +520,19 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     description:
+
+
+
+
+
+
 
 
 
@@ -274,7 +544,19 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     tags: ["Node.js", "GraphQL", "PostgreSQL", "React"],
+
+
+
+
+
+
 
 
 
@@ -286,7 +568,19 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     href: "/projects",
+
+
+
+
+
+
 
 
 
@@ -298,7 +592,19 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
     stat: "3 languages",
+
+
+
+
+
+
 
 
 
@@ -310,7 +616,25 @@ const featuredProjects = [
 
 
 
+
+
+
+
+
+
 ];
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -328,7 +652,19 @@ const skills = [
 
 
 
+
+
+
+
+
+
   { name: "React & Next.js", category: "Frontend" },
+
+
+
+
+
+
 
 
 
@@ -340,7 +676,19 @@ const skills = [
 
 
 
+
+
+
+
+
+
   { name: "Tailwind CSS", category: "Styling" },
+
+
+
+
+
+
 
 
 
@@ -352,7 +700,19 @@ const skills = [
 
 
 
+
+
+
+
+
+
   { name: "Node.js", category: "Backend" },
+
+
+
+
+
+
 
 
 
@@ -364,7 +724,19 @@ const skills = [
 
 
 
+
+
+
+
+
+
   { name: "PostgreSQL", category: "Database" },
+
+
+
+
+
+
 
 
 
@@ -376,7 +748,19 @@ const skills = [
 
 
 
+
+
+
+
+
+
   { name: "Docker", category: "DevOps" },
+
+
+
+
+
+
 
 
 
@@ -388,7 +772,25 @@ const skills = [
 
 
 
+
+
+
+
+
+
 ];
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -406,7 +808,19 @@ const services = [
 
 
 
+
+
+
+
+
+
   {
+
+
+
+
+
+
 
 
 
@@ -418,13 +832,31 @@ const services = [
 
 
 
+
+
+
+
+
+
     title: "UI Engineering",
 
 
 
 
 
+
+
+
+
+
+
     description:
+
+
+
+
+
+
 
 
 
@@ -436,13 +868,31 @@ const services = [
 
 
 
+
+
+
+
+
+
   },
 
 
 
 
 
+
+
+
+
+
+
   {
+
+
+
+
+
+
 
 
 
@@ -454,13 +904,31 @@ const services = [
 
 
 
+
+
+
+
+
+
     title: "Full-Stack Development",
 
 
 
 
 
+
+
+
+
+
+
     description:
+
+
+
+
+
+
 
 
 
@@ -472,13 +940,31 @@ const services = [
 
 
 
+
+
+
+
+
+
   },
 
 
 
 
 
+
+
+
+
+
+
   {
+
+
+
+
+
+
 
 
 
@@ -490,13 +976,31 @@ const services = [
 
 
 
+
+
+
+
+
+
     title: "Design Systems",
 
 
 
 
 
+
+
+
+
+
+
     description:
+
+
+
+
+
+
 
 
 
@@ -508,7 +1012,19 @@ const services = [
 
 
 
+
+
+
+
+
+
   },
+
+
+
+
+
+
 
 
 
@@ -520,7 +1036,19 @@ const services = [
 
 
 
+
+
+
+
+
+
     icon: Activity,
+
+
+
+
+
+
 
 
 
@@ -532,7 +1060,19 @@ const services = [
 
 
 
+
+
+
+
+
+
     description:
+
+
+
+
+
+
 
 
 
@@ -544,13 +1084,37 @@ const services = [
 
 
 
+
+
+
+
+
+
   },
 
 
 
 
 
+
+
+
+
+
+
 ];
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -568,13 +1132,31 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
   {
 
 
 
 
 
+
+
+
+
+
+
     quote:
+
+
+
+
+
+
 
 
 
@@ -586,7 +1168,19 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
     author: "Sarah Chen",
+
+
+
+
+
+
 
 
 
@@ -598,7 +1192,19 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
     avatar: "https://media.licdn.com/dms/image/v2/D4E03AQGjE5KHtNTVUg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1726348449200?e=2147483647&v=beta&t=QsEtF3ZBHFreJv4dUXj5k_54HpBuVVnuXYVkqH4HEiM",
+
+
+
+
+
+
 
 
 
@@ -610,13 +1216,31 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
   {
 
 
 
 
 
+
+
+
+
+
+
     quote:
+
+
+
+
+
+
 
 
 
@@ -628,7 +1252,19 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
     author: "Marcus Webb",
+
+
+
+
+
+
 
 
 
@@ -640,13 +1276,31 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
     avatar: "https://media.licdn.com/dms/image/v2/D5603AQHiO__VqpQUdw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1678486481013?e=2147483647&v=beta&t=QG1Jt2LVkSGbO12WKv9Iz5RNGPdtnNqloYSNBmEqdNk",
 
 
 
 
 
+
+
+
+
+
+
   },
+
+
+
+
+
+
 
 
 
@@ -658,7 +1312,19 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
     quote:
+
+
+
+
+
+
 
 
 
@@ -670,7 +1336,19 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
     author: "Priya Nair",
+
+
+
+
+
+
 
 
 
@@ -682,7 +1360,19 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
     avatar: "http://yearsbuildingmaterials.com/cdn/shop/files/Years_Building_Materials_a9ad7db8-c2e6-4a2e-aeee-2d7f0469c399.png?v=1776452422",
+
+
+
+
+
+
 
 
 
@@ -694,7 +1384,25 @@ const testimonials = [
 
 
 
+
+
+
+
+
+
 ];
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -712,7 +1420,19 @@ const stats = [
 
 
 
+
+
+
+
+
+
   { value: "5+", label: "Years building products" },
+
+
+
+
+
+
 
 
 
@@ -724,7 +1444,19 @@ const stats = [
 
 
 
+
+
+
+
+
+
   { value: "12", label: "Happy clients" },
+
+
+
+
+
+
 
 
 
@@ -736,7 +1468,25 @@ const stats = [
 
 
 
+
+
+
+
+
+
 ];
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -760,15 +1510,32 @@ const stats = [
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 function TagPill({ tag }: { tag: string }) {
 
 
 
 
 
+
+
+
+
+
+
   return (
-    <span
-      className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/5 text-white/50 border border-white/8">
+    <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/5 text-white/50 border border-white/8">
       {tag}
     </span>
   );
@@ -777,7 +1544,25 @@ function TagPill({ tag }: { tag: string }) {
 
 
 
+
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -795,7 +1580,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
   project,
+
+
+
+
+
+
 
 
 
@@ -807,7 +1604,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
 }: {
+
+
+
+
+
+
 
 
 
@@ -819,7 +1628,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
   index: number;
+
+
+
+
+
+
 
 
 
@@ -831,15 +1652,22 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
   return (
-    <motion.div
-      variants={fadeInUp}
-      whileHover={{ y: -4 }}
-      transition={{ duration: 0.25, ease: "easeOut" }}
-      className="group relative flex flex-col rounded-2xl border border-white/8 bg-white/3 overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.2),0_8px_24px_-8px_rgba(0,0,0,0.4)] hover:border-rose-500/30 hover:shadow-[0_1px_2px_rgba(0,0,0,0.2),0_16px_40px_-12px_rgba(168,85,247,0.15)] transition-all duration-300">
+    <motion.div variants={fadeInUp} whileHover={{ y: -4 }} transition={{ duration: 0.25, ease: "easeOut" }} className="group relative flex flex-col rounded-2xl border border-white/8 bg-white/3 overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.2),0_8px_24px_-8px_rgba(0,0,0,0.4)] hover:border-rose-500/30 hover:shadow-[0_1px_2px_rgba(0,0,0,0.2),0_16px_40px_-12px_rgba(168,85,247,0.15)] transition-all duration-300">
       {/* Image */}
-      <div
-        className="relative h-48 overflow-hidden bg-white/5">
+      <div className="relative h-48 overflow-hidden bg-white/5">
+
+
+
+
+
+
 
 
 
@@ -855,7 +1683,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
             (e.currentTarget as HTMLImageElement).style.display = "none";
+
+
+
+
+
+
 
 
 
@@ -867,8 +1707,19 @@ function ProjectCard({
 
 
 
-        <div
-          className="absolute inset-0 bg-gradient-to-t from-[#0f0f0f] via-transparent to-transparent" />
+
+
+
+
+
+
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0f0f0f] via-transparent to-transparent" />
+
+
+
+
+
+
 
 
 
@@ -880,8 +1731,19 @@ function ProjectCard({
 
 
 
-          <span
-            className="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-500/30 backdrop-blur-sm">
+
+
+
+
+
+
+          <span className="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-500/30 backdrop-blur-sm">
+
+
+
+
+
+
 
 
 
@@ -893,7 +1755,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
             Featured
+
+
+
+
+
+
 
 
 
@@ -905,14 +1779,31 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
         )}
 
 
 
 
 
-        <span
-          className="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-medium bg-black/50 text-white/70 border border-white/10 backdrop-blur-sm">
+
+
+
+
+
+
+        <span className="absolute top-3 right-3 px-2.5 py-1 rounded-full text-xs font-medium bg-black/50 text-white/70 border border-white/10 backdrop-blur-sm">
+
+
+
+
+
+
 
 
 
@@ -924,7 +1815,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
         </span>
+
+
+
+
+
+
 
 
 
@@ -938,8 +1841,19 @@ function ProjectCard({
 
 
 
-        <h3
-          className="font-space-grotesk font-semibold text-lg text-white tracking-tight">
+
+
+
+
+
+
+        <h3 className="font-space-grotesk font-semibold text-lg text-white tracking-tight">
+
+
+
+
+
+
 
 
 
@@ -951,14 +1865,31 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
         </h3>
 
 
 
 
 
-        <p
-          className="text-sm text-white/50 leading-relaxed flex-1">
+
+
+
+
+
+
+        <p className="text-sm text-white/50 leading-relaxed flex-1">
+
+
+
+
+
+
 
 
 
@@ -970,7 +1901,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
         </p>
+
+
+
+
+
+
 
 
 
@@ -982,7 +1925,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
           {project.tags.map((tag) => (
+
+
+
+
+
+
 
 
 
@@ -994,7 +1949,19 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
           ))}
+
+
+
+
+
+
 
 
 
@@ -1006,9 +1973,19 @@ function ProjectCard({
 
 
 
-        <Link
-          href={project.href}
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-rose-400 hover:text-rose-300 transition-colors duration-200 mt-2 group/link">
+
+
+
+
+
+
+        <Link href={project.href} className="inline-flex items-center gap-1.5 text-sm font-medium text-rose-400 hover:text-rose-300 transition-colors duration-200 mt-2 group/link">
+
+
+
+
+
+
 
 
 
@@ -1020,13 +1997,31 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
           <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform duration-200" />
 
 
 
 
 
+
+
+
+
+
+
         </Link>
+
+
+
+
+
+
 
 
 
@@ -1040,7 +2035,25 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
 }
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1064,13 +2077,37 @@ function ProjectCard({
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 export default function HomePage() {
 
 
 
 
 
+
+
+
+
+
+
   const t = useTranslations();
+
+
+
+
+
+
 
 
 
@@ -1088,7 +2125,25 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
   const motionProps = (variants: typeof fadeInUp) =>
+
+
+
+
+
+
 
 
 
@@ -1106,13 +2161,28 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
   return (
-    <main
-      className="min-h-screen bg-[#0a0a0a] text-white overflow-x-hidden">
+    <main className="min-h-screen bg-[#0a0a0a] text-white overflow-x-hidden">
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
-      <section
-        id="home"
-        className="relative min-h-screen flex items-center justify-center px-6 pt-24 pb-20">
+      <section id="home" className="relative min-h-screen flex items-center justify-center px-6 pt-24 pb-20">
+
+
+
+
+
+
 
 
 
@@ -1124,28 +2194,55 @@ export default function HomePage() {
 
 
 
-        <div
-          className="absolute inset-0 overflow-hidden pointer-events-none">
 
 
 
 
 
-          <div
-            className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-rose-600/10 blur-[120px]" />
+
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
 
 
 
 
 
-          <div
-            className="absolute top-1/3 left-1/3 w-[300px] h-[300px] rounded-full bg-orange-600/8 blur-[80px]" />
+
+
+
+
+
+
+          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-rose-600/10 blur-[120px]" />
+
+
+
+
+
+
+
+
+
+
+
+          <div className="absolute top-1/3 left-1/3 w-[300px] h-[300px] rounded-full bg-orange-600/8 blur-[80px]" />
+
+
+
+
+
+
 
 
 
 
 
           {/* Subtle grid */}
+
+
+
+
+
+
 
 
 
@@ -1159,7 +2256,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               backgroundImage:
+
+
+
+
+
+
 
 
 
@@ -1171,13 +2280,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               backgroundSize: "60px 60px",
 
 
 
 
 
+
+
+
+
+
+
             }} />
+
+
+
+
+
+
 
 
 
@@ -1195,11 +2322,25 @@ export default function HomePage() {
 
 
 
-        <motion.div
-          variants={staggerContainer}
-          initial="hidden"
-          animate="visible"
-          className="relative z-10 max-w-4xl mx-auto text-center">
+
+
+
+
+
+
+
+
+
+
+
+
+        <motion.div variants={staggerContainer} initial="hidden" animate="visible" className="relative z-10 max-w-4xl mx-auto text-center">
+
+
+
+
+
+
 
 
 
@@ -1211,7 +2352,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           <motion.div {...motionProps(fadeIn)} className="mb-8">
+
+
+
+
+
+
 
 
 
@@ -1222,13 +2375,28 @@ export default function HomePage() {
               style={{
 
 
+
+
+
                 color: "#22c55e",
+
+
+
 
 
                 backgroundColor: "#d946ef"
 
 
+
+
+
               }}>
+
+
+
+
+
+
 
 
 
@@ -1240,7 +2408,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               {t("hero.badge")}
+
+
+
+
+
+
 
 
 
@@ -1252,7 +2432,25 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           </motion.div>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1270,9 +2468,19 @@ export default function HomePage() {
 
 
 
-          <motion.h1
-            {...motionProps(fadeInUp)}
-            className="font-space-grotesk text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-balance leading-[1.05] mb-6">
+
+
+
+
+
+
+          <motion.h1 {...motionProps(fadeInUp)} className="font-space-grotesk text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-balance leading-[1.05] mb-6">
+
+
+
+
+
+
 
 
 
@@ -1284,8 +2492,19 @@ export default function HomePage() {
 
 
 
-            <span
-              className="bg-gradient-to-r from-rose-400 via-violet-400 to-orange-400 bg-clip-text text-transparent">
+
+
+
+
+
+
+            <span className="bg-gradient-to-r from-rose-400 via-violet-400 to-orange-400 bg-clip-text text-transparent">
+
+
+
+
+
+
 
 
 
@@ -1297,13 +2516,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </span>{" "}
 
 
 
 
 
+
+
+
+
+
+
             {t("hero.headline3")}
+
+
+
+
+
+
 
 
 
@@ -1321,21 +2558,49 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
           {/* Sub */}
 
 
 
 
 
-          <motion.p
-            {...motionProps(fadeInUp)}
-            className="text-lg md:text-xl text-white/50 leading-relaxed max-w-2xl mx-auto mb-10 text-pretty">
+
+
+
+
+
+
+          <motion.p {...motionProps(fadeInUp)} className="text-lg md:text-xl text-white/50 leading-relaxed max-w-2xl mx-auto mb-10 text-pretty">
+
+
+
+
+
+
 
 
 
 
 
             {t("hero.sub")}
+
+
+
+
+
+
 
 
 
@@ -1353,23 +2618,49 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
           {/* CTAs */}
 
 
 
 
 
-          <motion.div
-            {...motionProps(fadeInUp)}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4">
 
 
 
 
 
-            <Link
-              href="/projects"
-              className="group inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_24px_rgba(168,85,247,0.3)] hover:shadow-[0_0_32px_rgba(168,85,247,0.5)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500">
+
+          <motion.div {...motionProps(fadeInUp)} className="flex flex-col sm:flex-row items-center justify-center gap-4">
+
+
+
+
+
+
+
+
+
+
+
+            <Link href="/projects" className="group inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_24px_rgba(168,85,247,0.3)] hover:shadow-[0_0_32px_rgba(168,85,247,0.5)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500">
+
+
+
+
+
+
 
 
 
@@ -1381,7 +2672,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" />
+
+
+
+
+
+
 
 
 
@@ -1393,10 +2696,19 @@ export default function HomePage() {
 
 
 
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white/80 hover:text-white font-semibold text-sm border border-white/10 hover:border-white/20 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
-              style={{ backgroundColor: "#f97316" }}>
+
+
+
+
+
+
+            <Link href="/about" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white/80 hover:text-white font-semibold text-sm border border-white/10 hover:border-white/20 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500" style={{ backgroundColor: "#f97316" }}>
+
+
+
+
+
+
 
 
 
@@ -1408,13 +2720,37 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </Link>
 
 
 
 
 
+
+
+
+
+
+
           </motion.div>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1432,19 +2768,31 @@ export default function HomePage() {
 
 
 
-          <motion.div
-            {...motionProps(fadeIn)}
-            className="mt-16 flex flex-wrap items-center justify-center gap-6 text-sm text-white/30">
 
 
 
 
 
-            <a
-              href={BRAND.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 hover:text-white/60 transition-colors duration-200">
+
+          <motion.div {...motionProps(fadeIn)} className="mt-16 flex flex-wrap items-center justify-center gap-6 text-sm text-white/30">
+
+
+
+
+
+
+
+
+
+
+
+            <a href={BRAND.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-white/60 transition-colors duration-200">
+
+
+
+
+
+
 
 
 
@@ -1456,7 +2804,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               GitHub
+
+
+
+
+
+
 
 
 
@@ -1468,17 +2828,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             <span className="w-px h-4 bg-white/10" />
 
 
 
 
 
-            <a
-              href={BRAND.twitter}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 hover:text-white/60 transition-colors duration-200">
+
+
+
+
+
+
+            <a href={BRAND.twitter} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-white/60 transition-colors duration-200">
+
+
+
+
+
+
 
 
 
@@ -1490,13 +2864,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               Twitter
 
 
 
 
 
+
+
+
+
+
+
             </a>
+
+
+
+
+
+
 
 
 
@@ -1508,11 +2900,19 @@ export default function HomePage() {
 
 
 
-            <a
-              href={BRAND.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 hover:text-white/60 transition-colors duration-200">
+
+
+
+
+
+
+            <a href={BRAND.linkedin} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 hover:text-white/60 transition-colors duration-200">
+
+
+
+
+
+
 
 
 
@@ -1524,7 +2924,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               LinkedIn
+
+
+
+
+
+
 
 
 
@@ -1536,13 +2948,37 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           </motion.div>
 
 
 
 
 
+
+
+
+
+
+
         </motion.div>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1560,18 +2996,31 @@ export default function HomePage() {
 
 
 
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1.2, duration: 0.6 }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5">
 
 
 
 
 
-          <span
-            className="text-xs text-white/20 tracking-widest uppercase">
+
+        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.2, duration: 0.6 }} className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5">
+
+
+
+
+
+
+
+
+
+
+
+          <span className="text-xs text-white/20 tracking-widest uppercase">
+
+
+
+
+
+
 
 
 
@@ -1583,16 +3032,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           </span>
 
 
 
 
 
-          <motion.div
-            animate={{ y: [0, 6, 0] }}
-            transition={{ repeat: Infinity, duration: 1.6, ease: "easeInOut" }}
-            className="w-px h-8 bg-gradient-to-b from-white/20 to-transparent" />
+
+
+
+
+
+
+          <motion.div animate={{ y: [0, 6, 0] }} transition={{ repeat: Infinity, duration: 1.6, ease: "easeInOut" }} className="w-px h-8 bg-gradient-to-b from-white/20 to-transparent" />
+
+
+
+
+
+
 
 
 
@@ -1604,37 +3068,59 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
       </section>
       {/* ── Stats ────────────────────────────────────────────────────────── */}
-      <section
-        className="relative border-y border-white/5 bg-white/[0.02] py-14 px-6">
+      <section className="relative border-y border-white/5 bg-white/[0.02] py-14 px-6">
 
 
 
 
 
-        <motion.div
-          variants={staggerContainer}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-60px" }}
-          className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
 
 
 
 
 
-          {stats.map((stat, __atomicIdx) => (<motion.div
-            key={stat.label}
-            variants={scaleIn}
-            className="flex flex-col items-center text-center gap-1">
+
+        <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-60px" }} className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
+
+
+
+
+
+
+
+
+
+
+
+          {stats.map((stat, __atomicIdx) => (<motion.div key={stat.label} variants={scaleIn} className="flex flex-col items-center text-center gap-1">
+
+
+
 
 
             <span
               className="font-space-grotesk text-4xl font-bold bg-gradient-to-br from-white to-white/60 bg-clip-text text-transparent"
-              style={__atomicIdx === 1 ? {
+              style={__atomicIdx === 3 ? {
+                color: "#22c55e"
+              } : __atomicIdx === 1 ? {
+
                 backgroundColor: "#f97316"
+
               } : undefined}>
+
+
+
+
+
+
 
 
 
@@ -1646,11 +3132,22 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </span>
 
 
-            <span
-              className="text-sm text-white/40">{stat.label}</span>
+
+
+
+            <span className="text-sm text-white/40">{stat.label}</span>
+
+
+
 
 
           </motion.div>))}
@@ -1659,7 +3156,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
         </motion.div>
+
+
+
+
+
+
 
 
 
@@ -1673,7 +3182,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
         <div className="max-w-6xl mx-auto">
+
+
+
+
+
+
 
 
 
@@ -1685,20 +3206,31 @@ export default function HomePage() {
 
 
 
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            className="mb-14">
 
 
 
 
 
-            <motion.p
-              variants={fadeIn}
-              className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3">
+
+          <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }} className="mb-14">
+
+
+
+
+
+
+
+
+
+
+
+            <motion.p variants={fadeIn} className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3">
+
+
+
+
+
+
 
 
 
@@ -1710,22 +3242,43 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </motion.p>
 
 
 
 
 
-            <div
-              className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
 
 
 
 
 
-              <motion.h2
-                variants={fadeInUp}
-                className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight text-balance">
+
+            <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+
+
+
+
+
+
+
+
+
+
+
+              <motion.h2 variants={fadeInUp} className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight text-balance">
+
+
+
+
+
+
 
 
 
@@ -1737,7 +3290,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </motion.h2>
+
+
+
+
+
+
 
 
 
@@ -1749,9 +3314,19 @@ export default function HomePage() {
 
 
 
-                <Link
-                  href="/projects"
-                  className="inline-flex items-center gap-1.5 text-sm font-medium text-white/50 hover:text-white transition-colors duration-200 group">
+
+
+
+
+
+
+                <Link href="/projects" className="inline-flex items-center gap-1.5 text-sm font-medium text-white/50 hover:text-white transition-colors duration-200 group">
+
+
+
+
+
+
 
 
 
@@ -1763,7 +3338,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                   <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform duration-200" />
+
+
+
+
+
+
 
 
 
@@ -1775,7 +3362,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </motion.div>
+
+
+
+
+
+
 
 
 
@@ -1787,7 +3386,25 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           </motion.div>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1805,12 +3422,19 @@ export default function HomePage() {
 
 
 
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-60px" }}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+
+
+
+
+          <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-60px" }} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+
+
+
+
 
 
 
@@ -1822,7 +3446,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               <ProjectCard key={project.id} project={project} index={i} />
+
+
+
+
+
+
 
 
 
@@ -1834,7 +3470,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           </motion.div>
+
+
+
+
+
+
 
 
 
@@ -1846,11 +3494,21 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
       </section>
       {/* ── Services ─────────────────────────────────────────────────────── */}
-      <section
-        id="services"
-        className="py-24 md:py-32 px-6 bg-white/[0.015] border-y border-white/5">
+      <section id="services" className="py-24 md:py-32 px-6 bg-white/[0.015] border-y border-white/5">
+
+
+
+
+
+
 
 
 
@@ -1862,8 +3520,19 @@ export default function HomePage() {
 
 
 
-          <div
-            className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+
+
+
+
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+
+
+
+
+
 
 
 
@@ -1875,19 +3544,31 @@ export default function HomePage() {
 
 
 
-            <motion.div
-              variants={staggerContainer}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-80px" }}>
 
 
 
 
 
-              <motion.p
-                variants={fadeIn}
-                className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3">
+
+            <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }}>
+
+
+
+
+
+
+
+
+
+
+
+              <motion.p variants={fadeIn} className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3">
+
+
+
+
+
+
 
 
 
@@ -1899,15 +3580,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </motion.p>
 
 
 
 
 
-              <motion.h2
-                variants={fadeInUp}
-                className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight text-balance mb-5">
+
+
+
+
+
+
+              <motion.h2 variants={fadeInUp} className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight text-balance mb-5">
+
+
+
+
+
+
 
 
 
@@ -1919,15 +3616,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </motion.h2>
 
 
 
 
 
-              <motion.p
-                variants={fadeInUp}
-                className="text-white/50 leading-relaxed mb-8 max-w-md">
+
+
+
+
+
+
+              <motion.p variants={fadeInUp} className="text-white/50 leading-relaxed mb-8 max-w-md">
+
+
+
+
+
+
 
 
 
@@ -1939,7 +3652,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </motion.p>
+
+
+
+
+
+
 
 
 
@@ -1951,9 +3676,19 @@ export default function HomePage() {
 
 
 
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_20px_rgba(168,85,247,0.25)] hover:shadow-[0_0_28px_rgba(168,85,247,0.4)] transition-all duration-300">
+
+
+
+
+
+
+                <Link href="/contact" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_20px_rgba(168,85,247,0.25)] hover:shadow-[0_0_28px_rgba(168,85,247,0.4)] transition-all duration-300">
+
+
+
+
+
+
 
 
 
@@ -1965,7 +3700,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                   <ArrowRight className="w-4 h-4" />
+
+
+
+
+
+
 
 
 
@@ -1977,13 +3724,37 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </motion.div>
 
 
 
 
 
+
+
+
+
+
+
             </motion.div>
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2001,12 +3772,19 @@ export default function HomePage() {
 
 
 
-            <motion.div
-              variants={staggerContainer}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true, margin: "-60px" }}
-              className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+
+
+
+
+
+            <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-60px" }} className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+
+
+
+
+
 
 
 
@@ -2018,21 +3796,33 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 const Icon = svc.icon;
 
 
 
 
 
+
+
+
+
+
+
                 return (
-                  <motion.div
-                    key={svc.title}
-                    variants={scaleIn}
-                    whileHover={{ y: -3 }}
-                    transition={{ duration: 0.2 }}
-                    className="p-5 rounded-2xl border border-white/8 bg-white/3 hover:border-rose-500/25 hover:bg-white/5 transition-all duration-300 shadow-[0_1px_2px_rgba(0,0,0,0.15),0_4px_16px_-4px_rgba(0,0,0,0.3)]">
-                    <div
-                      className="w-9 h-9 rounded-xl bg-rose-500/10 border border-rose-500/20 flex items-center justify-center mb-4">
+                  <motion.div key={svc.title} variants={scaleIn} whileHover={{ y: -3 }} transition={{ duration: 0.2 }} className="p-5 rounded-2xl border border-white/8 bg-white/3 hover:border-rose-500/25 hover:bg-white/5 transition-all duration-300 shadow-[0_1px_2px_rgba(0,0,0,0.15),0_4px_16px_-4px_rgba(0,0,0,0.3)]">
+                    <div className="w-9 h-9 rounded-xl bg-rose-500/10 border border-rose-500/20 flex items-center justify-center mb-4">
+
+
+
+
+
+
 
 
 
@@ -2044,9 +3834,20 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                     </div>
-                    <h3
-                      className="font-space-grotesk font-semibold text-sm text-white mb-2">
+                    <h3 className="font-space-grotesk font-semibold text-sm text-white mb-2">
+
+
+
+
+
+
 
 
 
@@ -2058,15 +3859,32 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                     </h3>
-                    <p
-                      className="text-xs text-white/45 leading-relaxed">
+                    <p className="text-xs text-white/45 leading-relaxed">
+
+
+
+
+
+
 
 
 
 
 
                       {svc.description}
+
+
+
+
+
+
 
 
 
@@ -2080,7 +3898,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               })}
+
+
+
+
+
+
 
 
 
@@ -2092,13 +3922,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           </div>
 
 
 
 
 
+
+
+
+
+
+
         </div>
+
+
+
+
+
+
 
 
 
@@ -2112,26 +3960,43 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
         <div className="max-w-6xl mx-auto">
 
 
 
 
 
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            className="text-center mb-14">
 
 
 
 
 
-            <motion.p
-              variants={fadeIn}
-              className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3">
+
+          <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }} className="text-center mb-14">
+
+
+
+
+
+
+
+
+
+
+
+            <motion.p variants={fadeIn} className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3">
+
+
+
+
+
+
 
 
 
@@ -2143,15 +4008,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </motion.p>
 
 
 
 
 
-            <motion.h2
-              variants={fadeInUp}
-              className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight">
+
+
+
+
+
+
+            <motion.h2 variants={fadeInUp} className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight">
+
+
+
+
+
+
 
 
 
@@ -2163,7 +4044,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </motion.h2>
+
+
+
+
+
+
 
 
 
@@ -2181,31 +4074,49 @@ export default function HomePage() {
 
 
 
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-60px" }}
-            className="flex flex-wrap justify-center gap-3">
 
 
 
 
 
-            {skills.map((skill, __atomicIdx) => (<motion.div
-              key={skill.name}
-              variants={scaleIn}
-              whileHover={{ scale: 1.06, y: -2 }}
-              transition={{ duration: 0.2 }}
-              className="group flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-white/8 bg-white/3 hover:border-rose-500/30 hover:bg-rose-500/5 transition-all duration-200 cursor-default shadow-[0_1px_2px_rgba(0,0,0,0.1)]">
 
 
-              <span
-                className="w-1.5 h-1.5 rounded-full bg-rose-500/60 group-hover:bg-rose-400 transition-colors duration-200" />
 
 
-              <span
-                className="text-sm font-medium text-white/70 group-hover:text-white/90 transition-colors duration-200">
+
+
+
+          <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-60px" }} className="flex flex-wrap justify-center gap-3">
+
+
+
+
+
+
+
+
+
+
+
+            {skills.map((skill, __atomicIdx) => (<motion.div key={skill.name} variants={scaleIn} whileHover={{ scale: 1.06, y: -2 }} transition={{ duration: 0.2 }} className="group flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-white/8 bg-white/3 hover:border-rose-500/30 hover:bg-rose-500/5 transition-all duration-200 cursor-default shadow-[0_1px_2px_rgba(0,0,0,0.1)]">
+
+
+
+
+
+              <span className="w-1.5 h-1.5 rounded-full bg-rose-500/60 group-hover:bg-rose-400 transition-colors duration-200" />
+
+
+
+
+
+              <span className="text-sm font-medium text-white/70 group-hover:text-white/90 transition-colors duration-200">
+
+
+
+
+
+
 
 
 
@@ -2217,11 +4128,25 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </span>
 
 
-              <span
-                className="text-xs text-white/25 group-hover:text-white/40 transition-colors duration-200">
+
+
+
+              <span className="text-xs text-white/25 group-hover:text-white/40 transition-colors duration-200">
+
+
+
+
+
+
 
 
 
@@ -2233,7 +4158,16 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </span>
+
+
+
 
 
             </motion.div>))}
@@ -2242,7 +4176,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           </motion.div>
+
+
+
+
+
+
 
 
 
@@ -2254,11 +4200,21 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
       </section>
       {/* ── Testimonials ─────────────────────────────────────────────────── */}
-      <section
-        id="testimonials"
-        className="py-24 md:py-32 px-6 bg-white/[0.015] border-y border-white/5">
+      <section id="testimonials" className="py-24 md:py-32 px-6 bg-white/[0.015] border-y border-white/5">
+
+
+
+
+
+
 
 
 
@@ -2270,20 +4226,31 @@ export default function HomePage() {
 
 
 
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            className="text-center mb-14">
 
 
 
 
 
-            <motion.p
-              variants={fadeIn}
-              className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3">
+
+          <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }} className="text-center mb-14">
+
+
+
+
+
+
+
+
+
+
+
+            <motion.p variants={fadeIn} className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3">
+
+
+
+
+
+
 
 
 
@@ -2295,15 +4262,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </motion.p>
 
 
 
 
 
-            <motion.h2
-              variants={fadeInUp}
-              className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight">
+
+
+
+
+
+
+            <motion.h2 variants={fadeInUp} className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight">
+
+
+
+
+
+
 
 
 
@@ -2315,7 +4298,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </motion.h2>
+
+
+
+
+
+
 
 
 
@@ -2333,18 +4328,37 @@ export default function HomePage() {
 
 
 
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-60px" }}
-            className="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+
+
+
+
+
+
+
+
+
+
+
+          <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-60px" }} className="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+
+
+
+
+
 
 
 
 
 
             {testimonials.map((t_item, i) => (
+
+
+
+
+
+
 
 
 
@@ -2361,7 +4375,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                   i === 1 ? "md:mt-6" : ""
+
+
+
+
+
+
 
 
 
@@ -2373,14 +4399,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 {/* Quote mark */}
 
 
 
 
 
-                <span
-                  className="absolute top-5 right-5 text-4xl leading-none text-rose-500/20 font-serif select-none">
+
+
+
+
+
+
+                <span className="absolute top-5 right-5 text-4xl leading-none text-rose-500/20 font-serif select-none">
+
+
+
+
+
+
 
 
 
@@ -2392,14 +4435,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 </span>
 
 
 
 
 
-                <p
-                  className="text-sm text-white/60 leading-relaxed mb-6 relative z-10">
+
+
+
+
+
+
+                <p className="text-sm text-white/60 leading-relaxed mb-6 relative z-10">
+
+
+
+
+
+
 
 
 
@@ -2411,14 +4471,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 </p>
 
 
 
 
 
-                <div
-                  className="flex items-center gap-3">
+
+
+
+
+
+
+                <div className="flex items-center gap-3">
+
+
+
+
+
+
 
 
 
@@ -2434,7 +4511,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                       const el = e.currentTarget as HTMLImageElement;
+
+
+
+
+
+
 
 
 
@@ -2446,7 +4535,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                     }} />
+
+
+
+
+
+
 
 
 
@@ -2458,8 +4559,19 @@ export default function HomePage() {
 
 
 
-                    <p
-                      className="text-sm font-semibold text-white">
+
+
+
+
+
+
+                    <p className="text-sm font-semibold text-white">
+
+
+
+
+
+
 
 
 
@@ -2471,14 +4583,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                     </p>
 
 
 
 
 
-                    <p
-                      className="text-xs text-white/40">{t_item.role}</p>
+
+
+
+
+
+
+                    <p className="text-xs text-white/40">{t_item.role}</p>
+
+
+
+
+
+
 
 
 
@@ -2490,7 +4619,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 </div>
+
+
+
+
+
+
 
 
 
@@ -2502,7 +4643,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             ))}
+
+
+
+
+
+
 
 
 
@@ -2514,7 +4667,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
         </div>
+
+
+
+
+
+
 
 
 
@@ -2528,18 +4693,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
         <div className="max-w-3xl mx-auto">
 
 
 
 
 
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-80px" }}
-            className="relative rounded-3xl border border-white/8 bg-white/3 p-10 md:p-16 text-center overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.2),0_24px_64px_-16px_rgba(0,0,0,0.5)]">
+
+
+
+
+
+
+          <motion.div variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-80px" }} className="relative rounded-3xl border border-white/8 bg-white/3 p-10 md:p-16 text-center overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.2),0_24px_64px_-16px_rgba(0,0,0,0.5)]">
+
+
+
+
+
+
 
 
 
@@ -2551,14 +4729,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             <div className="absolute inset-0 pointer-events-none">
 
 
 
 
 
-              <div
-                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-rose-600/12 blur-[80px]" />
+
+
+
+
+
+
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-rose-600/12 blur-[80px]" />
+
+
+
+
+
+
 
 
 
@@ -2576,9 +4771,25 @@ export default function HomePage() {
 
 
 
-            <motion.p
-              variants={fadeIn}
-              className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-4 relative z-10">
+
+
+
+
+
+
+
+
+
+
+
+
+            <motion.p variants={fadeIn} className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-4 relative z-10">
+
+
+
+
+
+
 
 
 
@@ -2590,15 +4801,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </motion.p>
 
 
 
 
 
-            <motion.h2
-              variants={fadeInUp}
-              className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight text-balance mb-5 relative z-10">
+
+
+
+
+
+
+            <motion.h2 variants={fadeInUp} className="font-space-grotesk text-3xl md:text-4xl font-bold tracking-tight text-balance mb-5 relative z-10">
+
+
+
+
+
+
 
 
 
@@ -2610,21 +4837,43 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
             </motion.h2>
 
 
 
 
 
-            <motion.p
-              variants={fadeInUp}
-              className="text-white/50 leading-relaxed mb-10 max-w-lg mx-auto relative z-10">
+
+
+
+
+
+
+            <motion.p variants={fadeInUp} className="text-white/50 leading-relaxed mb-10 max-w-lg mx-auto relative z-10">
+
+
+
+
+
+
 
 
 
 
 
               {t("cta.sub")}
+
+
+
+
+
+
 
 
 
@@ -2642,17 +4891,37 @@ export default function HomePage() {
 
 
 
-            <motion.div
-              variants={fadeInUp}
-              className="flex flex-col sm:flex-row items-center justify-center gap-4 relative z-10">
 
 
 
 
 
-              <Link
-                href="/contact"
-                className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_28px_rgba(168,85,247,0.35)] hover:shadow-[0_0_40px_rgba(168,85,247,0.55)] transition-all duration-300">
+
+
+
+
+
+
+
+            <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row items-center justify-center gap-4 relative z-10">
+
+
+
+
+
+
+
+
+
+
+
+              <Link href="/contact" className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_28px_rgba(168,85,247,0.35)] hover:shadow-[0_0_40px_rgba(168,85,247,0.55)] transition-all duration-300">
+
+
+
+
+
+
 
 
 
@@ -2664,7 +4933,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 {t("cta.button")}
+
+
+
+
+
+
 
 
 
@@ -2676,17 +4957,31 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </Link>
 
 
 
 
 
-              <a
-                href={BRAND.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 text-white/70 hover:text-white font-semibold text-sm border border-white/10 hover:border-white/20 transition-all duration-300">
+
+
+
+
+
+
+              <a href={BRAND.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 text-white/70 hover:text-white font-semibold text-sm border border-white/10 hover:border-white/20 transition-all duration-300">
+
+
+
+
+
+
 
 
 
@@ -2698,7 +4993,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 {t("cta.github")}
+
+
+
+
+
+
 
 
 
@@ -2710,7 +5017,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
               </a>
+
+
+
+
+
+
 
 
 
@@ -2728,15 +5047,37 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
             {/* Checklist */}
 
 
 
 
 
-            <motion.ul
-              variants={staggerContainer}
-              className="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-2 relative z-10">
+
+
+
+
+
+
+            <motion.ul variants={staggerContainer} className="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-2 relative z-10">
+
+
+
+
+
+
 
 
 
@@ -2748,7 +5089,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 t("cta.check1"),
+
+
+
+
+
+
 
 
 
@@ -2760,25 +5113,49 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
                 t("cta.check3"),
 
 
 
 
 
-              ].map((item, __atomicIdx) => (<motion.li
-                key={item}
-                variants={fadeIn}
-                className="inline-flex items-center gap-1.5 text-xs text-white/40">
+
+
+
+
+
+
+              ].map((item, __atomicIdx) => (<motion.li key={item} variants={fadeIn} className="inline-flex items-center gap-1.5 text-xs text-white/40">
+
+
+
 
 
                 <Check className="w-3.5 h-3.5 text-rose-400" />
 
 
+
+
+
                 {item}
 
 
+
+
+
               </motion.li>))}
+
+
+
+
+
+
 
 
 
@@ -2790,7 +5167,19 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
           </motion.div>
+
+
+
+
+
+
 
 
 
@@ -2802,9 +5191,21 @@ export default function HomePage() {
 
 
 
+
+
+
+
+
+
       </section>
     </main>
   );
+
+
+
+
+
+
 
 
 
