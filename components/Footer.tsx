@@ -44,7 +44,7 @@ export default function Footer() {
   return (
     <footer className="relative border-t border-white/5 bg-[#0a0a0a]">
       {/* Subtle glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-px bg-gradient-to-r from-transparent via-purple-500/40 to-transparent" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-px bg-gradient-to-r from-transparent via-rose-500/40 to-transparent" />
 
       <motion.div
         variants={staggerContainer}
@@ -57,7 +57,7 @@ export default function Footer() {
           {/* Brand */}
           <motion.div variants={fadeInUp} className="md:col-span-1">
             <Link href="/" className="inline-flex items-center gap-2 mb-4 group">
-              <span className="w-8 h-8 rounded-lg bg-gradient-to-br from-purple-500 to-indigo-500 flex items-center justify-center text-xs font-bold text-white shadow-[0_0_12px_rgba(168,85,247,0.3)]">
+              <span className="w-8 h-8 rounded-lg bg-gradient-to-br from-rose-500 to-orange-500 flex items-center justify-center text-xs font-bold text-white shadow-[0_0_12px_rgba(168,85,247,0.3)]">
                 AM
               </span>
               <span className="font-space-grotesk font-semibold text-white/90">
@@ -105,7 +105,7 @@ export default function Footer() {
                 >
                   <Icon
                     size={15}
-                    className="text-purple-400/60 group-hover:text-purple-400 transition-colors duration-200"
+                    className="text-rose-400/60 group-hover:text-rose-400 transition-colors duration-200"
                   />
                   {label}
                 </a>

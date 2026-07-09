@@ -145,7 +145,7 @@ function ProjectCard({
       variants={fadeInUp}
       whileHover={{ y: -4 }}
       transition={{ duration: 0.25, ease: "easeOut" }}
-      className="group relative flex flex-col rounded-2xl border border-white/8 bg-white/3 overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.2),0_8px_24px_-8px_rgba(0,0,0,0.4)] hover:border-purple-500/30 hover:shadow-[0_1px_2px_rgba(0,0,0,0.2),0_16px_40px_-12px_rgba(168,85,247,0.15)] transition-all duration-300"
+      className="group relative flex flex-col rounded-2xl border border-white/8 bg-white/3 overflow-hidden shadow-[0_1px_2px_rgba(0,0,0,0.2),0_8px_24px_-8px_rgba(0,0,0,0.4)] hover:border-rose-500/30 hover:shadow-[0_1px_2px_rgba(0,0,0,0.2),0_16px_40px_-12px_rgba(168,85,247,0.15)] transition-all duration-300"
     >
       {/* Image */}
       <div className="relative h-48 overflow-hidden bg-white/5">
@@ -159,7 +159,7 @@ function ProjectCard({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0f0f0f] via-transparent to-transparent" />
         {project.featured && (
-          <span className="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-purple-500/20 text-purple-300 border border-purple-500/30 backdrop-blur-sm">
+          <span className="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-500/30 backdrop-blur-sm">
             <Star className="w-3 h-3" />
             Featured
           </span>
@@ -184,7 +184,7 @@ function ProjectCard({
         </div>
         <Link
           href={project.href}
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-purple-400 hover:text-purple-300 transition-colors duration-200 mt-2 group/link"
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-rose-400 hover:text-rose-300 transition-colors duration-200 mt-2 group/link"
         >
           View project
           <ArrowRight className="w-3.5 h-3.5 group-hover/link:translate-x-1 transition-transform duration-200" />
@@ -212,8 +212,8 @@ export default function HomePage() {
       >
         {/* Background glow */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-purple-600/10 blur-[120px]" />
-          <div className="absolute top-1/3 left-1/3 w-[300px] h-[300px] rounded-full bg-indigo-600/8 blur-[80px]" />
+          <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-rose-600/10 blur-[120px]" />
+          <div className="absolute top-1/3 left-1/3 w-[300px] h-[300px] rounded-full bg-orange-600/8 blur-[80px]" />
           {/* Subtle grid */}
           <div
             className="absolute inset-0 opacity-[0.03]"
@@ -233,7 +233,7 @@ export default function HomePage() {
         >
           {/* Badge */}
           <motion.div {...motionProps(fadeIn)} className="mb-8">
-            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold bg-purple-500/10 text-purple-300 border border-purple-500/20 tracking-wide uppercase">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold bg-rose-500/10 text-rose-300 border border-rose-500/20 tracking-wide uppercase">
               <Sparkles className="w-3.5 h-3.5" />
               {t("hero.badge")}
             </span>
@@ -245,7 +245,7 @@ export default function HomePage() {
             className="font-space-grotesk text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-balance leading-[1.05] mb-6"
           >
             {t("hero.headline1")}{" "}
-            <span className="bg-gradient-to-r from-purple-400 via-violet-400 to-indigo-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-rose-400 via-violet-400 to-orange-400 bg-clip-text text-transparent">
               {t("hero.headline2")}
             </span>{" "}
             {t("hero.headline3")}
@@ -266,14 +266,14 @@ export default function HomePage() {
           >
             <Link
               href="/projects"
-              className="group inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-semibold text-sm shadow-[0_0_24px_rgba(168,85,247,0.3)] hover:shadow-[0_0_32px_rgba(168,85,247,0.5)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500"
+              className="group inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_24px_rgba(168,85,247,0.3)] hover:shadow-[0_0_32px_rgba(168,85,247,0.5)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
             >
               {t("hero.cta_primary")}
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-200" />
             </Link>
             <Link
               href="/about"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white/80 hover:text-white font-semibold text-sm border border-white/10 hover:border-white/20 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 hover:bg-white/10 text-white/80 hover:text-white font-semibold text-sm border border-white/10 hover:border-white/20 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
             >
               {t("hero.cta_secondary")}
             </Link>
@@ -371,7 +371,7 @@ export default function HomePage() {
           >
             <motion.p
               variants={fadeIn}
-              className="text-xs font-semibold uppercase tracking-widest text-purple-400 mb-3"
+              className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3"
             >
               {t("projects.label")}
             </motion.p>
@@ -425,7 +425,7 @@ export default function HomePage() {
             >
               <motion.p
                 variants={fadeIn}
-                className="text-xs font-semibold uppercase tracking-widest text-purple-400 mb-3"
+                className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3"
               >
                 {t("services.label")}
               </motion.p>
@@ -444,7 +444,7 @@ export default function HomePage() {
               <motion.div variants={fadeInUp}>
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-semibold text-sm shadow-[0_0_20px_rgba(168,85,247,0.25)] hover:shadow-[0_0_28px_rgba(168,85,247,0.4)] transition-all duration-300"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_20px_rgba(168,85,247,0.25)] hover:shadow-[0_0_28px_rgba(168,85,247,0.4)] transition-all duration-300"
                 >
                   {t("services.cta")}
                   <ArrowRight className="w-4 h-4" />
@@ -468,10 +468,10 @@ export default function HomePage() {
                     variants={scaleIn}
                     whileHover={{ y: -3 }}
                     transition={{ duration: 0.2 }}
-                    className="p-5 rounded-2xl border border-white/8 bg-white/3 hover:border-purple-500/25 hover:bg-white/5 transition-all duration-300 shadow-[0_1px_2px_rgba(0,0,0,0.15),0_4px_16px_-4px_rgba(0,0,0,0.3)]"
+                    className="p-5 rounded-2xl border border-white/8 bg-white/3 hover:border-rose-500/25 hover:bg-white/5 transition-all duration-300 shadow-[0_1px_2px_rgba(0,0,0,0.15),0_4px_16px_-4px_rgba(0,0,0,0.3)]"
                   >
-                    <div className="w-9 h-9 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center mb-4">
-                      <Icon className="w-4.5 h-4.5 text-purple-400" />
+                    <div className="w-9 h-9 rounded-xl bg-rose-500/10 border border-rose-500/20 flex items-center justify-center mb-4">
+                      <Icon className="w-4.5 h-4.5 text-rose-400" />
                     </div>
                     <h3 className="font-space-grotesk font-semibold text-sm text-white mb-2">
                       {svc.title}
@@ -499,7 +499,7 @@ export default function HomePage() {
           >
             <motion.p
               variants={fadeIn}
-              className="text-xs font-semibold uppercase tracking-widest text-purple-400 mb-3"
+              className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3"
             >
               {t("skills.label")}
             </motion.p>
@@ -524,9 +524,9 @@ export default function HomePage() {
                 variants={scaleIn}
                 whileHover={{ scale: 1.06, y: -2 }}
                 transition={{ duration: 0.2 }}
-                className="group flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-white/8 bg-white/3 hover:border-purple-500/30 hover:bg-purple-500/5 transition-all duration-200 cursor-default shadow-[0_1px_2px_rgba(0,0,0,0.1)]"
+                className="group flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-white/8 bg-white/3 hover:border-rose-500/30 hover:bg-rose-500/5 transition-all duration-200 cursor-default shadow-[0_1px_2px_rgba(0,0,0,0.1)]"
               >
-                <span className="w-1.5 h-1.5 rounded-full bg-purple-500/60 group-hover:bg-purple-400 transition-colors duration-200" />
+                <span className="w-1.5 h-1.5 rounded-full bg-rose-500/60 group-hover:bg-rose-400 transition-colors duration-200" />
                 <span className="text-sm font-medium text-white/70 group-hover:text-white/90 transition-colors duration-200">
                   {skill.name}
                 </span>
@@ -554,7 +554,7 @@ export default function HomePage() {
           >
             <motion.p
               variants={fadeIn}
-              className="text-xs font-semibold uppercase tracking-widest text-purple-400 mb-3"
+              className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-3"
             >
               {t("testimonials.label")}
             </motion.p>
@@ -579,12 +579,12 @@ export default function HomePage() {
                 variants={fadeInUp}
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.25 }}
-                className={`relative p-6 rounded-2xl border border-white/8 bg-white/3 shadow-[0_1px_2px_rgba(0,0,0,0.15),0_8px_24px_-8px_rgba(0,0,0,0.35)] hover:border-purple-500/25 transition-all duration-300 ${
+                className={`relative p-6 rounded-2xl border border-white/8 bg-white/3 shadow-[0_1px_2px_rgba(0,0,0,0.15),0_8px_24px_-8px_rgba(0,0,0,0.35)] hover:border-rose-500/25 transition-all duration-300 ${
                   i === 1 ? "md:mt-6" : ""
                 }`}
               >
                 {/* Quote mark */}
-                <span className="absolute top-5 right-5 text-4xl leading-none text-purple-500/20 font-serif select-none">
+                <span className="absolute top-5 right-5 text-4xl leading-none text-rose-500/20 font-serif select-none">
                   &ldquo;
                 </span>
                 <p className="text-sm text-white/60 leading-relaxed mb-6 relative z-10">
@@ -625,12 +625,12 @@ export default function HomePage() {
           >
             {/* Glow */}
             <div className="absolute inset-0 pointer-events-none">
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-purple-600/12 blur-[80px]" />
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 rounded-full bg-rose-600/12 blur-[80px]" />
             </div>
 
             <motion.p
               variants={fadeIn}
-              className="text-xs font-semibold uppercase tracking-widest text-purple-400 mb-4 relative z-10"
+              className="text-xs font-semibold uppercase tracking-widest text-rose-400 mb-4 relative z-10"
             >
               {t("cta.label")}
             </motion.p>
@@ -653,7 +653,7 @@ export default function HomePage() {
             >
               <Link
                 href="/contact"
-                className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-semibold text-sm shadow-[0_0_28px_rgba(168,85,247,0.35)] hover:shadow-[0_0_40px_rgba(168,85,247,0.55)] transition-all duration-300"
+                className="group inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-semibold text-sm shadow-[0_0_28px_rgba(168,85,247,0.35)] hover:shadow-[0_0_40px_rgba(168,85,247,0.55)] transition-all duration-300"
               >
                 <Mail className="w-4 h-4" />
                 {t("cta.button")}
@@ -686,7 +686,7 @@ export default function HomePage() {
                   variants={fadeIn}
                   className="inline-flex items-center gap-1.5 text-xs text-white/40"
                 >
-                  <Check className="w-3.5 h-3.5 text-purple-400" />
+                  <Check className="w-3.5 h-3.5 text-rose-400" />
                   {item}
                 </motion.li>
               ))}

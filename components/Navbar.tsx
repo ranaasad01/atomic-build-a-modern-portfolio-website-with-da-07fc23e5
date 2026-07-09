@@ -63,9 +63,9 @@ export default function Navbar() {
         {/* Logo */}
         <Link
           href="/"
-          className="group flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 rounded-lg"
+          className="group flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500 rounded-lg"
         >
-          <span className="w-7 h-7 rounded-lg bg-gradient-to-br from-purple-500 to-indigo-500 flex items-center justify-center text-xs font-bold text-white shadow-[0_0_12px_rgba(168,85,247,0.4)] group-hover:shadow-[0_0_20px_rgba(168,85,247,0.6)] transition-all duration-300">
+          <span className="w-7 h-7 rounded-lg bg-gradient-to-br from-rose-500 to-orange-500 flex items-center justify-center text-xs font-bold text-white shadow-[0_0_12px_rgba(168,85,247,0.4)] group-hover:shadow-[0_0_20px_rgba(168,85,247,0.6)] transition-all duration-300">
             AM
           </span>
           <span className="font-space-grotesk font-semibold text-sm tracking-tight text-white/90 group-hover:text-white transition-colors duration-200">
@@ -80,7 +80,7 @@ export default function Navbar() {
               <Link
                 href={getLinkHref(link.href, link.type)}
                 onClick={(e) => handleLinkClick(e, link.href, link.type)}
-                className={`relative px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 ${
+                className={`relative px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500 ${
                   isActive(link.href)
                     ? "text-white"
                     : "text-white/50 hover:text-white/90"
@@ -103,7 +103,7 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-3">
           <Link
             href="/contact"
-            className="px-4 py-2 text-sm font-medium rounded-lg bg-gradient-to-r from-purple-600 to-indigo-600 text-white hover:from-purple-500 hover:to-indigo-500 transition-all duration-300 shadow-[0_0_16px_rgba(168,85,247,0.25)] hover:shadow-[0_0_24px_rgba(168,85,247,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500"
+            className="px-4 py-2 text-sm font-medium rounded-lg bg-gradient-to-r from-rose-600 to-orange-600 text-white hover:from-rose-500 hover:to-orange-500 transition-all duration-300 shadow-[0_0_16px_rgba(168,85,247,0.25)] hover:shadow-[0_0_24px_rgba(168,85,247,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
           >
             {t("nav.cta")}
           </Link>
@@ -112,7 +112,7 @@ export default function Navbar() {
         {/* Mobile toggle */}
         <button
           onClick={() => setMobileOpen((v) => !v)}
-          className="md:hidden p-2 rounded-lg text-white/60 hover:text-white hover:bg-white/6 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500"
+          className="md:hidden p-2 rounded-lg text-white/60 hover:text-white hover:bg-white/6 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
           aria-label="Toggle menu"
         >
           {mobileOpen ? <X size={20} /> : <Menu size={20} />}
@@ -149,7 +149,7 @@ export default function Navbar() {
                 <Link
                   href="/contact"
                   onClick={() => setMobileOpen(false)}
-                  className="block px-4 py-3 text-sm font-medium rounded-lg bg-gradient-to-r from-purple-600 to-indigo-600 text-white text-center"
+                  className="block px-4 py-3 text-sm font-medium rounded-lg bg-gradient-to-r from-rose-600 to-orange-600 text-white text-center"
                 >
                   {t("nav.cta")}
                 </Link>

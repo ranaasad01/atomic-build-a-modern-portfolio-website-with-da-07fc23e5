@@ -150,8 +150,8 @@ export default function ProjectsPage() {
     <main className="min-h-screen bg-[#0a0a0a] pt-24 pb-32">
       {/* Background glow */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-purple-600/5 rounded-full blur-[120px]" />
-        <div className="absolute bottom-1/3 right-0 w-[400px] h-[400px] bg-indigo-600/4 rounded-full blur-[100px]" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-rose-600/5 rounded-full blur-[120px]" />
+        <div className="absolute bottom-1/3 right-0 w-[400px] h-[400px] bg-orange-600/4 rounded-full blur-[100px]" />
       </div>
 
       <div className="relative max-w-6xl mx-auto px-6">
@@ -163,8 +163,8 @@ export default function ProjectsPage() {
           className="mb-16"
         >
           <motion.div variants={fadeInUp} className="flex items-center gap-2 mb-4">
-            <Sparkles className="w-4 h-4 text-purple-400" />
-            <span className="text-xs font-semibold uppercase tracking-widest text-purple-400">
+            <Sparkles className="w-4 h-4 text-rose-400" />
+            <span className="text-xs font-semibold uppercase tracking-widest text-rose-400">
               {t("projects.eyebrow")}
             </span>
           </motion.div>
@@ -174,7 +174,7 @@ export default function ProjectsPage() {
             className="font-space-grotesk text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white text-balance mb-5"
           >
             {t("projects.heading")}
-            <span className="block bg-gradient-to-r from-purple-400 to-indigo-400 bg-clip-text text-transparent">
+            <span className="block bg-gradient-to-r from-rose-400 to-orange-400 bg-clip-text text-transparent">
               {t("projects.headingAccent")}
             </span>
           </motion.h1>
@@ -203,9 +203,9 @@ export default function ProjectsPage() {
                 whileHover="hover"
                 whileTap={{ scale: 0.97 }}
                 onClick={() => setActiveTag(tag)}
-                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-200 border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 ${
+                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-all duration-200 border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500 ${
                   activeTag === tag
-                    ? "bg-purple-500/20 border-purple-500/50 text-purple-300 shadow-[0_0_12px_rgba(168,85,247,0.2)]"
+                    ? "bg-rose-500/20 border-rose-500/50 text-rose-300 shadow-[0_0_12px_rgba(168,85,247,0.2)]"
                     : "bg-white/4 border-white/8 text-white/50 hover:text-white/80 hover:border-white/16 hover:bg-white/8"
                 }`}
               >
@@ -248,7 +248,7 @@ export default function ProjectsPage() {
             <p className="text-white/30 text-lg">{t("projects.noResults")}</p>
             <button
               onClick={() => setActiveTag(ALL_TAG)}
-              className="mt-4 text-sm text-purple-400 hover:text-purple-300 transition-colors"
+              className="mt-4 text-sm text-rose-400 hover:text-rose-300 transition-colors"
             >
               {t("projects.clearFilter")}
             </button>
@@ -263,7 +263,7 @@ export default function ProjectsPage() {
           viewport={{ once: true, margin: "-80px" }}
           className="mt-24 rounded-2xl border border-white/8 bg-white/3 p-10 flex flex-col md:flex-row items-center justify-between gap-6 relative overflow-hidden"
         >
-          <div className="absolute inset-0 bg-gradient-to-br from-purple-600/8 to-indigo-600/4 pointer-events-none" />
+          <div className="absolute inset-0 bg-gradient-to-br from-rose-600/8 to-orange-600/4 pointer-events-none" />
           <div className="relative">
             <p className="text-lg font-semibold text-white mb-1">
               {t("projects.cta.heading")}
@@ -272,7 +272,7 @@ export default function ProjectsPage() {
           </div>
           <Link
             href="/contact"
-            className="relative flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-purple-500 hover:bg-purple-400 text-white text-sm font-semibold transition-all duration-200 shadow-[0_0_20px_rgba(168,85,247,0.35)] hover:shadow-[0_0_28px_rgba(168,85,247,0.5)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-400"
+            className="relative flex-shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-rose-500 hover:bg-rose-400 text-white text-sm font-semibold transition-all duration-200 shadow-[0_0_20px_rgba(168,85,247,0.35)] hover:shadow-[0_0_28px_rgba(168,85,247,0.5)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-400"
           >
             {t("projects.cta.button")}
             <ArrowRight className="w-4 h-4" />
@@ -311,13 +311,13 @@ function ProjectCard({
       style={{ willChange: "transform" }}
     >
       {/* Hover glow border */}
-      <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none ring-1 ring-purple-500/30" />
+      <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none ring-1 ring-rose-500/30" />
 
       {/* Featured badge */}
       {project.featured && (
-        <div className="absolute top-3 right-3 z-10 flex items-center gap-1 px-2 py-0.5 rounded-full bg-purple-500/20 border border-purple-500/40 backdrop-blur-sm">
-          <Sparkles className="w-3 h-3 text-purple-400" />
-          <span className="text-[10px] font-semibold text-purple-300 uppercase tracking-wider">
+        <div className="absolute top-3 right-3 z-10 flex items-center gap-1 px-2 py-0.5 rounded-full bg-rose-500/20 border border-rose-500/40 backdrop-blur-sm">
+          <Sparkles className="w-3 h-3 text-rose-400" />
+          <span className="text-[10px] font-semibold text-rose-300 uppercase tracking-wider">
             {t("projects.featured")}
           </span>
         </div>
@@ -350,7 +350,7 @@ function ProjectCard({
 
       {/* Content */}
       <div className="flex flex-col flex-1 p-5">
-        <h2 className="font-space-grotesk text-base font-semibold text-white mb-2 leading-snug group-hover:text-purple-200 transition-colors duration-200">
+        <h2 className="font-space-grotesk text-base font-semibold text-white mb-2 leading-snug group-hover:text-rose-200 transition-colors duration-200">
           {project.title}
         </h2>
 
@@ -376,7 +376,7 @@ function ProjectCard({
             href={project.liveUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-purple-400 hover:text-purple-300 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 rounded"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-rose-400 hover:text-rose-300 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500 rounded"
           >
             <ExternalLink className="w-3.5 h-3.5" />
             {t("projects.liveLink")}
@@ -386,7 +386,7 @@ function ProjectCard({
             href={project.githubUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-white/40 hover:text-white/70 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 rounded"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-white/40 hover:text-white/70 transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500 rounded"
           >
             <Github className="w-3.5 h-3.5" />
             {t("projects.githubLink")}

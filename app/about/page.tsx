@@ -74,8 +74,8 @@ export default function AboutPage() {
     <main className="min-h-screen bg-[#0a0a0a] pt-24 pb-32">
       {/* Background glow */}
       <div className="fixed inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] bg-purple-600/5 rounded-full blur-[120px]" />
-        <div className="absolute bottom-1/3 right-1/4 w-[400px] h-[400px] bg-indigo-600/5 rounded-full blur-[100px]" />
+        <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] bg-rose-600/5 rounded-full blur-[120px]" />
+        <div className="absolute bottom-1/3 right-1/4 w-[400px] h-[400px] bg-orange-600/5 rounded-full blur-[100px]" />
       </div>
 
       <div className="relative max-w-6xl mx-auto px-6">
@@ -86,7 +86,7 @@ export default function AboutPage() {
           animate="visible"
           className="mb-16"
         >
-          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-purple-400 mb-4">
+          <span className="inline-block text-xs font-semibold uppercase tracking-widest text-rose-400 mb-4">
             {t("about.label")}
           </span>
           <h1 className="font-space-grotesk text-4xl md:text-5xl font-bold tracking-tight text-white mb-4">
@@ -108,7 +108,7 @@ export default function AboutPage() {
           >
             {/* Avatar */}
             <div className="relative group">
-              <div className="absolute -inset-1 rounded-2xl bg-gradient-to-br from-purple-500/30 to-indigo-500/20 blur-md opacity-60 group-hover:opacity-90 transition-opacity duration-500" />
+              <div className="absolute -inset-1 rounded-2xl bg-gradient-to-br from-rose-500/30 to-orange-500/20 blur-md opacity-60 group-hover:opacity-90 transition-opacity duration-500" />
               <div className="relative w-full aspect-square rounded-2xl overflow-hidden border border-white/8 shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
                 <img
                   src="https://static.wikia.nocookie.net/prototype/images/2/25/Alexander_Mercer.png/revision/latest?cb=20120304015459"
@@ -139,7 +139,7 @@ export default function AboutPage() {
               <h2 className="font-space-grotesk text-xl font-semibold text-white mb-1">
                 {BRAND.name}
               </h2>
-              <p className="text-purple-400 text-sm font-medium mb-3">
+              <p className="text-rose-400 text-sm font-medium mb-3">
                 {BRAND.tagline}
               </p>
               <div className="flex items-center gap-1.5 text-white/40 text-sm">
@@ -160,7 +160,7 @@ export default function AboutPage() {
                   transition={{ duration: 0.2 }}
                   className="flex items-center gap-3 px-4 py-3 rounded-xl border border-white/6 bg-white/3 hover:bg-white/6 hover:border-white/12 text-white/60 hover:text-white transition-all duration-200 group"
                 >
-                  <Icon className="w-4 h-4 flex-shrink-0 text-purple-400 group-hover:text-purple-300 transition-colors" />
+                  <Icon className="w-4 h-4 flex-shrink-0 text-rose-400 group-hover:text-rose-300 transition-colors" />
                   <span className="text-sm font-medium">{label}</span>
                   <ExternalLink className="w-3 h-3 ml-auto opacity-0 group-hover:opacity-60 transition-opacity" />
                 </motion.a>
@@ -173,7 +173,7 @@ export default function AboutPage() {
               download
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white text-sm font-semibold shadow-[0_4px_20px_rgba(168,85,247,0.3)] hover:shadow-[0_4px_28px_rgba(168,85,247,0.5)] transition-all duration-300"
+              className="flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-gradient-to-r from-rose-600 to-orange-600 hover:from-rose-500 hover:to-orange-500 text-white text-sm font-semibold shadow-[0_4px_20px_rgba(168,85,247,0.3)] hover:shadow-[0_4px_28px_rgba(168,85,247,0.5)] transition-all duration-300"
             >
               <Download className="w-4 h-4" />
               {t("about.downloadResume")}
@@ -216,7 +216,7 @@ export default function AboutPage() {
                     key={group.category}
                     className="p-4 rounded-xl border border-white/6 bg-white/2"
                   >
-                    <p className="text-xs font-semibold text-purple-400 mb-3 uppercase tracking-wider">
+                    <p className="text-xs font-semibold text-rose-400 mb-3 uppercase tracking-wider">
                       {group.category}
                     </p>
                     <ul className="flex flex-col gap-1.5">
@@ -239,7 +239,7 @@ export default function AboutPage() {
 
               <div className="relative">
                 {/* Vertical line */}
-                <div className="absolute left-[7px] top-2 bottom-2 w-px bg-gradient-to-b from-purple-500/40 via-white/8 to-transparent" />
+                <div className="absolute left-[7px] top-2 bottom-2 w-px bg-gradient-to-b from-rose-500/40 via-white/8 to-transparent" />
 
                 <motion.ul
                   variants={staggerContainer}
@@ -255,7 +255,7 @@ export default function AboutPage() {
                       className="relative group"
                     >
                       {/* Dot */}
-                      <div className="absolute -left-8 top-1.5 w-3.5 h-3.5 rounded-full border-2 border-purple-500 bg-[#0a0a0a] shadow-[0_0_8px_rgba(168,85,247,0.5)] group-hover:shadow-[0_0_14px_rgba(168,85,247,0.8)] transition-shadow duration-300" />
+                      <div className="absolute -left-8 top-1.5 w-3.5 h-3.5 rounded-full border-2 border-rose-500 bg-[#0a0a0a] shadow-[0_0_8px_rgba(168,85,247,0.5)] group-hover:shadow-[0_0_14px_rgba(168,85,247,0.8)] transition-shadow duration-300" />
 
                       <div className="p-5 rounded-xl border border-white/6 bg-white/2 hover:bg-white/4 hover:border-white/10 transition-all duration-300 shadow-[0_2px_12px_rgba(0,0,0,0.2)]">
                         {/* Header row */}
@@ -265,8 +265,8 @@ export default function AboutPage() {
                               <span
                                 className={`inline-block w-1.5 h-1.5 rounded-full ${
                                   entry.type === "work"
-                                    ? "bg-purple-400"
-                                    : "bg-indigo-400"
+                                    ? "bg-rose-400"
+                                    : "bg-orange-400"
                                 }`}
                               />
                               <span className="text-xs font-medium text-white/30 uppercase tracking-wider">
@@ -276,7 +276,7 @@ export default function AboutPage() {
                             <h4 className="font-space-grotesk font-semibold text-white text-base">
                               {entry.role}
                             </h4>
-                            <p className="text-purple-400 text-sm font-medium">
+                            <p className="text-rose-400 text-sm font-medium">
                               {entry.org}
                             </p>
                           </div>
@@ -302,7 +302,7 @@ export default function AboutPage() {
                           {entry.tags.map((tag) => (
                             <span
                               key={tag}
-                              className="px-2.5 py-1 rounded-full text-xs font-medium bg-purple-500/10 text-purple-300 border border-purple-500/20"
+                              className="px-2.5 py-1 rounded-full text-xs font-medium bg-rose-500/10 text-rose-300 border border-rose-500/20"
                             >
                               {tag}
                             </span>
@@ -318,7 +318,7 @@ export default function AboutPage() {
             {/* Bottom CTA */}
             <motion.div
               variants={scaleIn}
-              className="p-8 rounded-2xl border border-white/6 bg-gradient-to-br from-purple-500/8 to-indigo-500/5 text-center"
+              className="p-8 rounded-2xl border border-white/6 bg-gradient-to-br from-rose-500/8 to-orange-500/5 text-center"
             >
               <p className="text-white/70 text-sm mb-2">{t("about.ctaLabel")}</p>
               <h4 className="font-space-grotesk text-xl font-semibold text-white mb-5">

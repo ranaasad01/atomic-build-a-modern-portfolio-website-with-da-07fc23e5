@@ -39,7 +39,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body className="bg-[#0f0f0f] text-white antialiased font-inter selection:bg-purple-500/30 selection:text-purple-200">
+      <body className="bg-[#0f0f0f] text-white antialiased font-inter selection:bg-rose-500/30 selection:text-rose-200">
         <LocaleProvider>
           <div className="relative min-h-screen flex flex-col">
             <Navbar />

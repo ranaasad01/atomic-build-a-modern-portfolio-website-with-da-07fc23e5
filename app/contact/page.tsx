@@ -30,7 +30,7 @@ const contactCards = [
     href: `mailto:${BRAND.email}`,
     description: "Best for project inquiries and collaboration",
     glowColor: "rgba(168,85,247,0.3)",
-    accentClass: "from-purple-500 to-indigo-500",
+    accentClass: "from-rose-500 to-orange-500",
   },
   {
     id: "linkedin",
@@ -40,7 +40,7 @@ const contactCards = [
     href: BRAND.linkedin,
     description: "Connect professionally and see my work history",
     glowColor: "rgba(99,102,241,0.3)",
-    accentClass: "from-indigo-500 to-blue-500",
+    accentClass: "from-orange-500 to-blue-500",
   },
   {
     id: "github",
@@ -50,7 +50,7 @@ const contactCards = [
     href: BRAND.github,
     description: "Browse open source projects and contributions",
     glowColor: "rgba(139,92,246,0.3)",
-    accentClass: "from-violet-500 to-purple-500",
+    accentClass: "from-violet-500 to-rose-500",
   },
 ];
 
@@ -103,9 +103,9 @@ export default function ContactPage() {
     <main className="min-h-screen bg-[#0a0a0a] pt-24 pb-32 relative overflow-hidden">
       {/* Background glow */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-purple-500/6 rounded-full blur-3xl" />
-        <div className="absolute bottom-1/3 right-1/4 w-80 h-80 bg-indigo-500/5 rounded-full blur-3xl" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-32 bg-gradient-to-b from-purple-500/40 to-transparent" />
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-rose-500/6 rounded-full blur-3xl" />
+        <div className="absolute bottom-1/3 right-1/4 w-80 h-80 bg-orange-500/5 rounded-full blur-3xl" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-32 bg-gradient-to-b from-rose-500/40 to-transparent" />
       </div>
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
@@ -116,9 +116,9 @@ export default function ContactPage() {
           animate="visible"
           className="text-center mb-20"
         >
-          <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-purple-500/20 bg-purple-500/8 mb-6">
-            <span className="w-1.5 h-1.5 rounded-full bg-purple-400 animate-pulse" />
-            <span className="text-xs font-medium text-purple-300 tracking-wide uppercase">
+          <motion.div variants={fadeIn} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-rose-500/20 bg-rose-500/8 mb-6">
+            <span className="w-1.5 h-1.5 rounded-full bg-rose-400 animate-pulse" />
+            <span className="text-xs font-medium text-rose-300 tracking-wide uppercase">
               {t("contact.badge")}
             </span>
           </motion.div>
@@ -128,7 +128,7 @@ export default function ContactPage() {
             className="font-space-grotesk text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-5 text-balance"
           >
             {t("contact.heading.line1")}{" "}
-            <span className="bg-gradient-to-r from-purple-400 to-indigo-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-rose-400 to-orange-400 bg-clip-text text-transparent">
               {t("contact.heading.accent")}
             </span>
           </motion.h1>
@@ -172,7 +172,7 @@ export default function ContactPage() {
                   whileHover={{ y: -3, scale: 1.01 }}
                   whileTap={{ scale: 0.99 }}
                   transition={{ duration: 0.2, ease: "easeOut" }}
-                  className="group relative flex items-start gap-4 p-5 rounded-2xl border border-white/6 bg-white/3 backdrop-blur-sm hover:border-purple-500/30 hover:bg-white/5 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500"
+                  className="group relative flex items-start gap-4 p-5 rounded-2xl border border-white/6 bg-white/3 backdrop-blur-sm hover:border-rose-500/30 hover:bg-white/5 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
                   style={{
                     boxShadow: "0 1px 2px rgba(0,0,0,0.2), 0 8px 24px -8px rgba(0,0,0,0.3)",
                   }}
@@ -206,7 +206,7 @@ export default function ContactPage() {
                   </div>
 
                   {/* Arrow */}
-                  <ArrowRight className="w-4 h-4 text-white/20 group-hover:text-purple-400 group-hover:translate-x-0.5 transition-all duration-200 flex-shrink-0 mt-1" />
+                  <ArrowRight className="w-4 h-4 text-white/20 group-hover:text-rose-400 group-hover:translate-x-0.5 transition-all duration-200 flex-shrink-0 mt-1" />
                 </motion.a>
               );
             })}
@@ -246,7 +246,7 @@ export default function ContactPage() {
               }}
             >
               {/* Card glow */}
-              <div className="absolute -inset-px rounded-2xl bg-gradient-to-br from-purple-500/10 via-transparent to-indigo-500/10 pointer-events-none" />
+              <div className="absolute -inset-px rounded-2xl bg-gradient-to-br from-rose-500/10 via-transparent to-orange-500/10 pointer-events-none" />
 
               {status === "success" ? (
                 <motion.div
@@ -268,7 +268,7 @@ export default function ContactPage() {
                   </div>
                   <button
                     onClick={handleReset}
-                    className="mt-2 px-5 py-2.5 text-sm font-medium text-purple-300 border border-purple-500/25 rounded-xl hover:bg-purple-500/10 hover:border-purple-500/40 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500"
+                    className="mt-2 px-5 py-2.5 text-sm font-medium text-rose-300 border border-rose-500/25 rounded-xl hover:bg-rose-500/10 hover:border-rose-500/40 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
                   >
                     {t("contact.form.success.reset")}
                   </button>
@@ -297,7 +297,7 @@ export default function ContactPage() {
                       value={form.name}
                       onChange={handleChange}
                       placeholder={t("contact.form.name.placeholder")}
-                      className={`w-full px-4 py-3 rounded-xl bg-white/5 border text-white text-sm placeholder:text-white/20 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/40 transition-all duration-200 ${
+                      className={`w-full px-4 py-3 rounded-xl bg-white/5 border text-white text-sm placeholder:text-white/20 focus:outline-none focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500/40 transition-all duration-200 ${
                         errors.name
                           ? "border-red-500/40 bg-red-500/5"
                           : "border-white/8 hover:border-white/15"
@@ -328,7 +328,7 @@ export default function ContactPage() {
                       value={form.email}
                       onChange={handleChange}
                       placeholder={t("contact.form.email.placeholder")}
-                      className={`w-full px-4 py-3 rounded-xl bg-white/5 border text-white text-sm placeholder:text-white/20 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/40 transition-all duration-200 ${
+                      className={`w-full px-4 py-3 rounded-xl bg-white/5 border text-white text-sm placeholder:text-white/20 focus:outline-none focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500/40 transition-all duration-200 ${
                         errors.email
                           ? "border-red-500/40 bg-red-500/5"
                           : "border-white/8 hover:border-white/15"
@@ -358,7 +358,7 @@ export default function ContactPage() {
                       value={form.message}
                       onChange={handleChange}
                       placeholder={t("contact.form.message.placeholder")}
-                      className={`w-full px-4 py-3 rounded-xl bg-white/5 border text-white text-sm placeholder:text-white/20 focus:outline-none focus:ring-2 focus:ring-purple-500/50 focus:border-purple-500/40 transition-all duration-200 resize-none leading-relaxed ${
+                      className={`w-full px-4 py-3 rounded-xl bg-white/5 border text-white text-sm placeholder:text-white/20 focus:outline-none focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500/40 transition-all duration-200 resize-none leading-relaxed ${
                         errors.message
                           ? "border-red-500/40 bg-red-500/5"
                           : "border-white/8 hover:border-white/15"
@@ -390,7 +390,7 @@ export default function ContactPage() {
                     whileHover={status !== "loading" ? { scale: 1.02 } : {}}
                     whileTap={status !== "loading" ? { scale: 0.98 } : {}}
                     transition={{ duration: 0.15, ease: "easeOut" }}
-                    className="relative w-full flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-sm text-white bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 disabled:opacity-60 disabled:cursor-not-allowed shadow-[0_0_24px_rgba(168,85,247,0.3)] hover:shadow-[0_0_32px_rgba(168,85,247,0.5)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-purple-500 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0a] overflow-hidden"
+                    className="relative w-full flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-semibold text-sm text-white bg-gradient-to-r from-rose-600 to-orange-600 hover:from-rose-500 hover:to-orange-500 disabled:opacity-60 disabled:cursor-not-allowed shadow-[0_0_24px_rgba(168,85,247,0.3)] hover:shadow-[0_0_32px_rgba(168,85,247,0.5)] transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0a] overflow-hidden"
                   >
                     {status === "loading" ? (
                       <>
