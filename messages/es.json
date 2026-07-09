@@ -1,0 +1,158 @@
+{
+  "nav": {
+    "brand": "Alex Mercer",
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "about": "Acerca de",
+    "contact": "Contacto",
+    "cta": "Contratarme"
+  },
+  "footer": {
+    "tagline": "Creando experiencias digitales elegantes con tecnologías web modernas. Abierto a nuevas oportunidades.",
+    "navigation": "Navegación",
+    "connect": "Conectar",
+    "copyright": "© {year} {name}. Todos los derechos reservados.",
+    "backToTop": "Volver arriba"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "name": "Alex Mercer",
+    "role": "Desarrollador Creativo",
+    "description": "Creo experiencias digitales elegantes en la intersección del diseño e ingeniería. Especializado en React, Next.js y arquitectura web moderna.",
+    "cta_primary": "Ver Mi Trabajo",
+    "cta_secondary": "Ponte en Contacto",
+    "scroll_hint": "Desplázate para explorar",
+    "badge": "Bienvenido a mi portafolio",
+    "headline1": "Diseñador y",
+    "headline2": "Desarrollador",
+    "headline3": "Creando hermosas experiencias digitales",
+    "sub": "Creo experiencias web modernas, accesibles y de alto rendimiento que resuelven problemas reales."
+  },
+  "projects": {
+    "heading": "Trabajos Destacados",
+    "subheading": "Una colección seleccionada de proyectos que reflejan mi pasión por código limpio y diseño reflexivo.",
+    "view_all": "Ver Todos los Proyectos",
+    "view_project": "Ver Proyecto",
+    "live_demo": "Demo en Vivo",
+    "source_code": "Código Fuente",
+    "clearFilter": "Limpiar Filtros",
+    "cta": {
+      "button": "Ver Proyecto",
+      "heading": "Explora Mi Trabajo Reciente",
+      "sub": "Explora mi trabajo y ve lo que he creado"
+    },
+    "eyebrow": "Trabajos Destacados",
+    "featured": "Proyecto Destacado",
+    "githubLink": "Ver Código",
+    "headingAccent": "Proyectos",
+    "label": "Proyectos",
+    "liveLink": "Demo en Vivo",
+    "noResults": "No se encontraron proyectos",
+    "of": "De",
+    "projectsLabel": "Todos los Proyectos",
+    "showing": "Mostrando"
+  },
+  "skills": {
+    "heading": "Habilidades y Stack",
+    "subheading": "Tecnologías con las que trabajo para dar vida a las ideas.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Herramientas y Plataformas",
+    "label": "Habilidades"
+  },
+  "about": {
+    "heading": "Sobre Mí",
+    "subheading": "Un poco sobre quién soy y qué me impulsa.",
+    "bio_1": "Soy un desarrollador full-stack con más de 5 años de experiencia construyendo productos que la gente ama. Me importa profundamente el oficio — desde interfaces pixel-perfect hasta backends robustos y escalables.",
+    "bio_2": "Cuando no estoy escribiendo código, estoy explorando arte generativo, contribuyendo a código abierto, o caminando en algún lugar sin señal celular.",
+    "experience_label": "Años de Experiencia",
+    "projects_label": "Proyectos Entregados",
+    "clients_label": "Clientes Satisfechos",
+    "download_cv": "Descargar CV",
+    "bio1": "Soy diseñador y desarrollador apasionado por crear experiencias digitales que combinen estética con funcionalidad.",
+    "bio2": "Con experiencia en tecnologías web modernas y sistemas de diseño, creo interfaces que los usuarios aman usar.",
+    "bio3": "Cuando no estoy diseñando, me encontrarás explorando nuevas herramientas, contribuyendo a código abierto, o compartiendo conocimiento con la comunidad.",
+    "bioLabel": "Sobre Mí",
+    "ctaButton": "Trabajemos Juntos",
+    "ctaHeading": "¿Listo para colaborar?",
+    "ctaLabel": "Ponte en Contacto",
+    "downloadResume": "Descargar Currículum",
+    "education": "Educación",
+    "experienceLabel": "Experiencia",
+    "label": "Quién Soy",
+    "skillsLabel": "Habilidades",
+    "work": "Trabajo"
+  },
+  "contact": {
+    "heading": {
+      "accent": "Ponte en Contacto",
+      "line1": "Creemos algo increíble juntos"
+    },
+    "subheading": "¿Tienes un proyecto en mente? Me encantaría saber sobre él.",
+    "name_label": "Tu Nombre",
+    "name_placeholder": "Jane Smith",
+    "email_label": "Correo Electrónico",
+    "email_placeholder": "jane@example.com",
+    "message_label": "Mensaje",
+    "message_placeholder": "Cuéntame sobre tu proyecto...",
+    "send_button": "Enviar Mensaje",
+    "sending": "Enviando...",
+    "success": "¡Mensaje enviado! Te responderé pronto.",
+    "or_reach": "O contáctame directamente",
+    "availability": {
+      "detail": "Disponible para oportunidades freelance y tiempo completo",
+      "status": "Abierto a Trabajar"
+    },
+    "badge": "Conectemos",
+    "form": {
+      "email": {
+        "label": "Correo electrónico",
+        "placeholder": "tu@email.com"
+      },
+      "heading": "Envíame un mensaje",
+      "message": {
+        "label": "Mensaje",
+        "placeholder": "Cuéntame sobre tu proyecto..."
+      },
+      "name": {
+        "label": "Nombre",
+        "placeholder": "Tu nombre"
+      },
+      "privacy": "Respeto tu privacidad. Puedes desuscribirte en cualquier momento.",
+      "submit": {
+        "idle": "Enviar Mensaje",
+        "sending": "Enviando..."
+      },
+      "subtext": "Te responderé dentro de 24 horas.",
+      "success": {
+        "body": "¡Gracias por contactarme! Revisaré tu mensaje y me pondré en contacto pronto.",
+        "heading": "¡Mensaje enviado!",
+        "reset": "Enviar Otro"
+      }
+    },
+    "info": {
+      "heading": "Otras Formas de Conectar",
+      "subtext": "Siéntete libre de contactarme a través de cualquiera de estos canales."
+    }
+  },
+  "cta": {
+    "button": "Ver Mi Trabajo",
+    "check1": "Responsivo y Accesible",
+    "check2": "Optimizado para Rendimiento",
+    "check3": "Stack Tecnológico Moderno",
+    "github": "GitHub",
+    "heading": "Creado con herramientas modernas y mejores prácticas",
+    "label": "Proyectos Destacados",
+    "sub": "Explora una selección de trabajos recientes que muestran experiencia en diseño y desarrollo."
+  },
+  "services": {
+    "cta": "Trabajemos juntos",
+    "heading": "Lo Que Ofrezco",
+    "label": "Servicios",
+    "sub": "Creando experiencias digitales con código limpio y diseño reflexivo"
+  },
+  "testimonials": {
+    "heading": "Lo Que Dicen",
+    "label": "Testimonios"
+  }
+}

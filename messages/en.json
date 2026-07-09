@@ -1,0 +1,158 @@
+{
+  "nav": {
+    "brand": "Alex Mercer",
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Hire Me"
+  },
+  "footer": {
+    "tagline": "Building elegant digital experiences with modern web technologies. Open to new opportunities.",
+    "navigation": "Navigation",
+    "connect": "Connect",
+    "copyright": "© {year} {name}. All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Alex Mercer",
+    "role": "Creative Developer",
+    "description": "I craft elegant digital experiences at the intersection of design and engineering. Specializing in React, Next.js, and modern web architecture.",
+    "cta_primary": "View My Work",
+    "cta_secondary": "Get In Touch",
+    "scroll_hint": "Scroll to explore",
+    "badge": "Welcome to my portfolio",
+    "headline1": "Designer &",
+    "headline2": "Developer",
+    "headline3": "Building beautiful digital experiences",
+    "sub": "I create modern, accessible, and performant web experiences that solve real problems."
+  },
+  "projects": {
+    "heading": "Selected Work",
+    "subheading": "A curated collection of projects that reflect my passion for clean code and thoughtful design.",
+    "view_all": "View All Projects",
+    "view_project": "View Project",
+    "live_demo": "Live Demo",
+    "source_code": "Source Code",
+    "clearFilter": "Clear Filters",
+    "cta": {
+      "button": "View Project",
+      "heading": "Explore My Latest Work",
+      "sub": "Explore my work and see what I've built"
+    },
+    "eyebrow": "Featured Work",
+    "featured": "Featured Project",
+    "githubLink": "View Code",
+    "headingAccent": "Projects",
+    "label": "Projects",
+    "liveLink": "Live Demo",
+    "noResults": "No projects found",
+    "of": "Of",
+    "projectsLabel": "All Projects",
+    "showing": "Showing"
+  },
+  "skills": {
+    "heading": "Skills & Stack",
+    "subheading": "Technologies I work with to bring ideas to life.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools & Platforms",
+    "label": "Skills"
+  },
+  "about": {
+    "heading": "About Me",
+    "subheading": "A bit about who I am and what drives me.",
+    "bio_1": "I'm a full-stack developer with over 5 years of experience building products that people love. I care deeply about the craft — from pixel-perfect interfaces to robust, scalable backends.",
+    "bio_2": "When I'm not writing code, I'm exploring generative art, contributing to open source, or hiking somewhere with no cell service.",
+    "experience_label": "Years Experience",
+    "projects_label": "Projects Shipped",
+    "clients_label": "Happy Clients",
+    "download_cv": "Download CV",
+    "bio1": "I'm a designer and developer passionate about creating digital experiences that blend aesthetics with functionality.",
+    "bio2": "With expertise in modern web technologies and design systems, I craft interfaces that users love to interact with.",
+    "bio3": "When I'm not designing, you'll find me exploring new tools, contributing to open source, or sharing knowledge with the community.",
+    "bioLabel": "About Me",
+    "ctaButton": "Let's Work Together",
+    "ctaHeading": "Ready to collaborate?",
+    "ctaLabel": "Get in Touch",
+    "downloadResume": "Download Resume",
+    "education": "Education",
+    "experienceLabel": "Experience",
+    "label": "Who I Am",
+    "skillsLabel": "Skills",
+    "work": "Work"
+  },
+  "contact": {
+    "heading": {
+      "accent": "Get In Touch",
+      "line1": "Let's create something amazing together"
+    },
+    "subheading": "Have a project in mind? I'd love to hear about it.",
+    "name_label": "Your Name",
+    "name_placeholder": "Jane Smith",
+    "email_label": "Email Address",
+    "email_placeholder": "jane@example.com",
+    "message_label": "Message",
+    "message_placeholder": "Tell me about your project...",
+    "send_button": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent! I'll get back to you soon.",
+    "or_reach": "Or reach me directly",
+    "availability": {
+      "detail": "Available for freelance and full-time opportunities",
+      "status": "Open to Work"
+    },
+    "badge": "Let's Connect",
+    "form": {
+      "email": {
+        "label": "Email",
+        "placeholder": "your@email.com"
+      },
+      "heading": "Send me a message",
+      "message": {
+        "label": "Message",
+        "placeholder": "Tell me about your project..."
+      },
+      "name": {
+        "label": "Name",
+        "placeholder": "Your name"
+      },
+      "privacy": "I respect your privacy. Unsubscribe at any time.",
+      "submit": {
+        "idle": "Send Message",
+        "sending": "Sending..."
+      },
+      "subtext": "I'll get back to you within 24 hours.",
+      "success": {
+        "body": "Thanks for reaching out! I'll review your message and be in touch soon.",
+        "heading": "Message sent!",
+        "reset": "Send Another"
+      }
+    },
+    "info": {
+      "heading": "Other Ways to Connect",
+      "subtext": "Feel free to reach out through any of these channels."
+    }
+  },
+  "cta": {
+    "button": "View My Work",
+    "check1": "Responsive & Accessible",
+    "check2": "Performance Optimized",
+    "check3": "Modern Tech Stack",
+    "github": "GitHub",
+    "heading": "Crafted with modern tools and best practices",
+    "label": "Featured Projects",
+    "sub": "Explore a selection of recent work showcasing design and development expertise."
+  },
+  "services": {
+    "cta": "Let's work together",
+    "heading": "What I Offer",
+    "label": "Services",
+    "sub": "Crafting digital experiences with clean code and thoughtful design"
+  },
+  "testimonials": {
+    "heading": "What People Say",
+    "label": "Testimonials"
+  }
+}
